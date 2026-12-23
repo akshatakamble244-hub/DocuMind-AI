@@ -1,0 +1,31 @@
+
+# Python
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# React
+node_modules/
+dist/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Generated database
+chroma_db/
+
+# Uploaded private documents
+uploaded_pdfs/*
+!uploaded_pdfs/.gitkeep
+
+# IDE
+.vscode/
+
+# Logs
+*.log
+
+# Streamlit secrets
+.streamlit/secrets.toml
